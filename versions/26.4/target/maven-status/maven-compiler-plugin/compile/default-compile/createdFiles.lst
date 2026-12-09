@@ -1,0 +1,14 @@
+fr\lele14\bestshop\utils\ChatManager.class
+fr\lele14\bestshop\menus\SellInventory.class
+fr\lele14\bestshop\models\CustomItem.class
+fr\lele14\bestshop\models\CustomCategory.class
+fr\lele14\bestshop\utils\InventoryUtils.class
+fr\lele14\bestshop\commands\BestShopCommand.class
+fr\lele14\bestshop\manager\Manager.class
+fr\lele14\bestshop\menus\CategoryInventory.class
+fr\lele14\bestshop\VaultAPI.class
+fr\lele14\bestshop\menus\MainInventory.class
+fr\lele14\bestshop\commands\ShopCommand.class
+fr\lele14\bestshop\utils\MMAPI.class
+fr\lele14\bestshop\BestShop.class
+fr\lele14\bestshop\menus\BuyInventory.class
