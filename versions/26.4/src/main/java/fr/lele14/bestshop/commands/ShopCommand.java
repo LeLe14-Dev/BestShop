@@ -18,6 +18,12 @@ public class ShopCommand implements CommandExecutor {
             return true;
         }
 
+        if (!p.hasPermission("bestshop.command.adminshop")) {
+
+            p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Vous n'avez pas la permission d'utilisé cette commande !</reset>"));
+            return true;
+        }
+
         MainInventory.openInventory(p);
 
         p.sendMessage(MMAPI.makeCompatible("<color:#78f09a>✔ Vous avez ouvert l'admin shop !</reset>"));
