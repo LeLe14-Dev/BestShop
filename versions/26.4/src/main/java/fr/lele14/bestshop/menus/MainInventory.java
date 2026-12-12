@@ -65,6 +65,9 @@ public class MainInventory implements Listener {
 
         if (!e.getView().title().equals(menuTitle)) return;
 
+        Inventory inv = e.getClickedInventory();
+        if (inv == null) return;
+
         e.setCancelled(true);
 
         for (CustomCategory category : Manager.getCategories()) {
@@ -73,9 +76,21 @@ public class MainInventory implements Listener {
 
             if (slot == position - 1) {
 
+                if (slot < 0 || slot >= e.getInventory().getSize()) {
+
+                    p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Une erreur inconnue est survenue !</reset>"));
+                    BestShop.getPlugin().getLogger().severe("Position invalide (" + position + ") pour la catégorie " + category.getConfigID());
+                    return;
+                }
+
+                if (category.getPermissionStatus() && !p.hasPermission(category.getPermissionName())) {
+
+                    p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Vous n'avez pas la permission d'accéder à cette catégorie !</reset>"));
+                    return;
+                }
+
                 CategoryInventory.openInventory(p, category);
             }
-
         }
     }
 }

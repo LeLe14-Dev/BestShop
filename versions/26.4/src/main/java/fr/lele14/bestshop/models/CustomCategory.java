@@ -15,9 +15,12 @@ public class CustomCategory {
 
     private final int position;
 
+    private final String permissionName;
+    private final boolean permission;
+
     private final List<CustomItem> items = new ArrayList<>();
 
-    public CustomCategory(String name, String configID, String mName, int position) {
+    public CustomCategory(String name, String configID, boolean permission, String mName, int position) {
 
         this.name = name;
         this.configID = configID;
@@ -30,6 +33,9 @@ public class CustomCategory {
 
             this.icon = material;
         }
+
+        this.permissionName = "bestshop.open." + configID.toLowerCase();
+        this.permission = permission;
     }
 
     public String getName() {
@@ -65,6 +71,16 @@ public class CustomCategory {
     public CustomCategory getObject() {
 
         return this;
+    }
+
+    public String getPermissionName() {
+
+        return permissionName;
+    }
+
+    public boolean getPermissionStatus() {
+
+        return permission;
     }
 
     public void addItem(CustomItem item) {

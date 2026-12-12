@@ -19,11 +19,15 @@ categories:
 
     position: 1
 
+    permission: true
+
   "utilities":
     name: "<#c79b50><b><italic:false>Catégorie ・ Utilitaires</b></reset>"
     icon: "REDSTONE"
 
     position: 2
+
+    permission: true
 
   "ores":
     name: "<#c79b50><b><italic:false>Catégorie ・ Minerais</b></reset>"
@@ -31,11 +35,15 @@ categories:
 
     position: 3
 
+    permission: true
+
   "cultures":
     name: "<#c79b50><b><italic:false>Catégorie ・ Cultures</b></reset>"
     icon: "WHEAT"
 
     position: 4
+
+    permission: true
 
   "aw":
     name: "<#c79b50><b><italic:false>Catégorie ・ Armes & Armure</b></reset>"
@@ -43,11 +51,15 @@ categories:
 
     position: 5
 
+    permission: true
+
   "loots":
     name: "<#c79b50><b><italic:false>Catégorie ・ Butin des Monstres</b></reset>"
     icon: "GUNPOWDER"
 
     position: 6
+
+    permission: true
 
 
 ###########################

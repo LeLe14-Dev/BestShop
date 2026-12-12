@@ -3,8 +3,12 @@ package fr.lele14.bestshop.manager;
 import fr.lele14.bestshop.BestShop;
 import fr.lele14.bestshop.models.CustomCategory;
 import fr.lele14.bestshop.models.CustomItem;
+import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.configuration.ConfigurationSection;
+
+import org.bukkit.permissions.Permission;
+import org.bukkit.permissions.PermissionDefault;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -28,8 +32,21 @@ public class Manager {
 
                 int position = BestShop.getPlugin().getConfig().getInt("categories." + category + ".position");
 
-                CustomCategory c = new CustomCategory(name, category, mName, position);
+                boolean permission = BestShop.getPlugin().getConfig().getBoolean("categories." + category + ".permission");
+
+                CustomCategory c = new CustomCategory(name, category, permission,  mName, position);
                 categories.add(c);
+
+                if (permission && Bukkit.getPluginManager().getPermission(c.getPermissionName()) == null) {
+
+                    Bukkit.getPluginManager().addPermission(
+                            new Permission(
+                                    c.getPermissionName(),
+                                    "This permission allows you to open the category " + category + ".",
+                                    PermissionDefault.OP
+                            )
+                    );
+                }
             }
         }
 
