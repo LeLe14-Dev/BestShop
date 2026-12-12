@@ -78,14 +78,14 @@ public class MainInventory implements Listener {
 
                 if (slot < 0 || slot >= e.getInventory().getSize()) {
 
-                    p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Une erreur inconnue est survenue !</reset>"));
-                    BestShop.getPlugin().getLogger().severe("Position invalide (" + position + ") pour la catégorie " + category.getConfigID());
+                    p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ An unknown error occurred!</reset>"));
+                    BestShop.getPlugin().getLogger().severe("Invalid position ("+ position + ") for the category " + category.getConfigID());
                     return;
                 }
 
                 if (category.getPermissionStatus() && !p.hasPermission(category.getPermissionName())) {
 
-                    p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Vous n'avez pas la permission d'accéder à cette catégorie !</reset>"));
+                    p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ You do not have permission to access this category!</reset>"));
                     return;
                 }
 

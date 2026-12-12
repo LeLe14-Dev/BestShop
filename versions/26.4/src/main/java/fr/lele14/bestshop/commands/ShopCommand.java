@@ -14,19 +14,19 @@ public class ShopCommand implements CommandExecutor {
 
         if (!(sender instanceof Player p)) {
 
-            sender.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Cette commande ne peut être executée seulement par un joueur !</reset>"));
+            sender.sendMessage(MMAPI.makeCompatible("<#f22222>✘ This command can only be executed by a player!</reset>"));
             return true;
         }
 
         if (!p.hasPermission("bestshop.command.adminshop")) {
 
-            p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Vous n'avez pas la permission d'utilisé cette commande !</reset>"));
+            p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ You do not have permission to use this command!</reset>"));
             return true;
         }
 
         MainInventory.openInventory(p);
 
-        p.sendMessage(MMAPI.makeCompatible("<color:#78f09a>✔ Vous avez ouvert l'admin shop !</reset>"));
+        p.sendMessage(MMAPI.makeCompatible("<color:#78f09a>✔ You have opened the admin shop!</reset>"));
 
         return true;
     }

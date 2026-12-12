@@ -20,7 +20,7 @@ public class BestShopCommand implements CommandExecutor, TabCompleter {
 
         if (!(args.length == 1)) {
 
-            sender.sendMessage(MMAPI.makeCompatible("<#f22222>✘ La commande a été mal utilisée ! Essayez plutôt la syntaxe suivante : /bs reload.</reset>"));
+            sender.sendMessage(MMAPI.makeCompatible("<#f22222>✘ The command was used incorrectly! Try the following syntax instead: /bs reload.</reset>"));
             return true;
         }
 
@@ -28,12 +28,12 @@ public class BestShopCommand implements CommandExecutor, TabCompleter {
 
             BestShop.getPlugin().reloadConfig();
             Manager.init();
-            sender.sendMessage(MMAPI.makeCompatible("<#78f09a>✔ La configuration a été re-chargée !</reset>"));
+            sender.sendMessage(MMAPI.makeCompatible("<#78f09a>✔ The configuration has been reloaded!</reset>"));
         }
 
         if (args[0].equalsIgnoreCase("help")) {
 
-            sender.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Le développeur du plugin n'a pas configuré d'aide !</reset>"));
+            sender.sendMessage(MMAPI.makeCompatible("<#f22222>✘ The plugin developer hasn't set up any help!</reset>"));
         }
 
 

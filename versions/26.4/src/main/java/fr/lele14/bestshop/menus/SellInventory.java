@@ -44,7 +44,7 @@ public class SellInventory implements Listener {
 
         } catch (NumberFormatException e) {
 
-            p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ La valeur saisie n'est pas un nombre entier !</reset>"));
+            p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ The value entered is not an integer!</reset>"));
             return;
         }
 
@@ -179,7 +179,7 @@ public class SellInventory implements Listener {
 
             if (!InventoryUtils.hasAmount(p, items.get(p.getUniqueId()).getMaterial(), value)) {
 
-                p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ Vous n'avez pas les items que vous souhaitez vendre !</reset>"));
+                p.sendMessage(MMAPI.makeCompatible("<#f22222>✘ You don't have the items you want to sell!</reset>"));
                 return;
             }
 
@@ -188,7 +188,7 @@ public class SellInventory implements Listener {
             VaultAPI.addMoney(p, items.get(p.getUniqueId()).getSellPrice() * value);
             p.getInventory().remove(itemStack);
 
-            p.sendMessage(MMAPI.makeCompatible("<#78f09a>✔ Vous avez vendu <b>x" + value + " " + items.get(p.getUniqueId()).getMaterial() + "</b> pour <b>" + items.get(p.getUniqueId()).getSellPrice() * value + "</b>$ !</reset>"));
+            p.sendMessage(MMAPI.makeCompatible("<#78f09a>✔ You sold <b>x" + value + " " + items.get(p.getUniqueId()).getMaterial() + "</b> for <b>" + items.get(p.getUniqueId()).getSellPrice() * value + "</b>$!</reset>"));
 
             // On retire la monney
         }
