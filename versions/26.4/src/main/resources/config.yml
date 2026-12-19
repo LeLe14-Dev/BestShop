@@ -19,7 +19,7 @@ categories:
 
     position: 1
 
-    permission: true
+    permission: false
 
   "utilities":
     name: "<#c79b50><b><italic:false>Catégorie ・ Utilitaires</b></reset>"
@@ -27,7 +27,7 @@ categories:
 
     position: 2
 
-    permission: true
+    permission: false
 
   "ores":
     name: "<#c79b50><b><italic:false>Catégorie ・ Minerais</b></reset>"
@@ -35,7 +35,7 @@ categories:
 
     position: 3
 
-    permission: true
+    permission: false
 
   "cultures":
     name: "<#c79b50><b><italic:false>Catégorie ・ Cultures</b></reset>"
@@ -43,7 +43,7 @@ categories:
 
     position: 4
 
-    permission: true
+    permission: false
 
   "aw":
     name: "<#c79b50><b><italic:false>Catégorie ・ Armes & Armure</b></reset>"
@@ -51,7 +51,7 @@ categories:
 
     position: 5
 
-    permission: true
+    permission: false
 
   "loots":
     name: "<#c79b50><b><italic:false>Catégorie ・ Butin des Monstres</b></reset>"
@@ -59,7 +59,7 @@ categories:
 
     position: 6
 
-    permission: true
+    permission: false
 
 
 ###########################
