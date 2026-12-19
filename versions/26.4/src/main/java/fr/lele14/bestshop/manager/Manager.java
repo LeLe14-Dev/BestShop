@@ -47,6 +47,11 @@ public class Manager {
                             )
                     );
                 }
+
+                if (!permission) {
+
+                    Bukkit.getPluginManager().removePermission(c.getPermissionName());
+                }
             }
         }
 
