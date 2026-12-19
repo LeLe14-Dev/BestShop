@@ -1,6 +1,6 @@
 name: BestShop
 description: Plugin to set up your own admin shop
-version: 2.0.0
+version: 2.1.1
 
 main: fr.lele14.bestshop.BestShop
 api-version: '26.2'
